@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Umbral · The Spain behind closed doors</title>
+  <meta name="description" content="Umbral arranges stays in private Andalusian estates and access to the Seville that is closed to visitors, with a private host beside you throughout.">
+  <meta name="theme-color" content="#15110E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Umbral">
+  <meta property="og:title" content="Umbral · The Spain behind closed doors">
+  <meta property="og:description" content="Private estates, closed doors and a private host in Seville. By introduction only.">
+  <meta property="og:url" content="https://umbral.nicolasalvarez.org/">
+  <meta property="og:image" content="https://umbral.nicolasalvarez.org/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A whitewashed hacienda among olive groves in Andalusia">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://umbral.nicolasalvarez.org/img/og.jpg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315110E'/%3E%3Cpath d='M9 28V15.5a7 7 0 1 1 14 0V28' fill='none' stroke='%23B98A45' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preload" href="data/land-110m.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+  <!-- Shared SVG: private-jet silhouette (top view, nose pointing right) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="jet" viewBox="0 0 100 60">
+      <path d="M97 30c0-2.3-3.6-3.6-9.5-3.8L23 26.4c-8 .2-14 1.2-18.4 2.6v2c4.4 1.4 10.4 2.4 18.4 2.6l64.5.2c5.9-.2 9.5-1.5 9.5-3.8z"/>
+      <path d="M61 26.6 43.5 4.5h-5.2l6.4 22.1zM61 33.4 43.5 55.5h-5.2l6.4-22.1z"/>
+      <path d="M12.5 28.6 4.8 18H1.6l5 10.6zM12.5 31.4 4.8 42H1.6l5-10.6z"/>
+      <rect x="15.5" y="20.6" width="12.5" height="4.6" rx="2.3"/>
+      <rect x="15.5" y="34.8" width="12.5" height="4.6" rx="2.3"/>
+    </symbol>
+  </svg>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- I. Globe and flight -->
+    <section class="scene intro" id="intro" aria-label="From New York to Seville">
+      <div class="intro__stage">
+        <canvas class="intro__globe" aria-hidden="true"></canvas>
+        <svg class="intro__jet" aria-hidden="true"><use href="#jet"/></svg>
+        <div class="intro__shade" aria-hidden="true"></div>
+        <div class="intro__flood" aria-hidden="true"></div>
+
+        <a class="chip chip--tl" href="#intro"><em>Umbral</em></a>
+        <span class="chip chip--tr">By introduction only</span>
+
+        <div class="intro__copy grid">
+          <p class="kicker" data-lines>Private Andalusia, arranged from Seville</p>
+          <h1 class="intro__title" data-lines>The Spain behind <em>closed doors.</em></h1>
+        </div>
+
+        <dl class="readout readout--bl" aria-live="off">
+          <div><dt>Origin</dt><dd>40.71° N&ensp;74.00° W</dd></div>
+          <div><dt>Position</dt><dd data-r="pos">40.71° N&ensp;74.00° W</dd></div>
+          <div><dt>Destination</dt><dd>37.39° N&ensp;5.98° W</dd></div>
+        </dl>
+        <dl class="readout readout--br" aria-live="off">
+          <div><dt>Distance</dt><dd><span data-r="dist">0</span> / <span data-r="total">5,734</span> km</dd></div>
+          <div><dt>Elapsed</dt><dd><span data-r="time">0h 00m</span> / 8h 10m</dd></div>
+          <div><dt>Flight</dt><dd>JFK → SVQ, private</dd></div>
+        </dl>
+
+        <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+      </div>
+    </section>
+
+    <!-- II. Arrival -->
+    <section class="scene arrival" id="arrival" aria-label="Arrival">
+      <div class="arrival__stage">
+        <p class="arrival__pre kicker">II&ensp;·&ensp;<em>Llegada</em></p>
+        <p class="arrival__fig caption">fig. 01, an olive estate, Sevilla</p>
+        <div class="arrival__media">
+          <img class="photo" src="img/webp/estates-olives.webp" alt="Guests with their host in the courtyard of a whitewashed hacienda among olive groves" width="1408" height="768" loading="lazy" decoding="async">
+          <div class="arrival__shade"></div>
+        </div>
+        <div class="arrival__copy grid">
+          <h2 class="wordmark" data-lines>Umbral</h2>
+          <p class="arrival__def caption"><em>umbral</em>&ensp;(n.)&ensp;threshold</p>
+          <p class="arrival__line" data-lines>Not a hotel. A house that opened its doors for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- III. The reel -->
+    <section class="scene reel" id="reel" aria-label="The reel: eight chapters of the year" aria-roledescription="carousel">
+      <div class="reel__stage">
+        <div class="reel__slides"></div>
+        <div class="reel__shade" aria-hidden="true"></div>
+
+        <div class="reel__bar" aria-hidden="true"></div>
+        <div class="reel__top">
+          <span class="reel__title caption">III&ensp;·&ensp;The year, by invitation</span>
+          <button class="reel__skip caption" type="button">Skip reel</button>
+        </div>
+
+        <div class="reel__info" aria-live="polite">
+          <p class="reel__season mono"></p>
+          <h3 class="reel__chapter"></h3>
+          <p class="reel__line"></p>
+          <p class="reel__tag">By invitation</p>
+        </div>
+        <p class="reel__fig caption"></p>
+        <p class="reel__count mono"><span class="reel__now">01</span>&thinsp;/&thinsp;<span class="reel__total">20</span></p>
+        <p class="reel__hint caption" aria-hidden="true"></p>
+      </div>
+    </section>
+
+    <!-- IV. The sixth star -->
+    <section class="scene sixth" id="sixth" aria-label="The sixth star">
+      <div class="grid sixth__grid">
+        <p class="kicker sixth__kicker">IV&ensp;·&ensp;<em>La sexta estrella</em></p>
+        <h2 class="sixth__title" data-lines>Five stars can be booked. <em>The sixth is an introduction.</em></h2>
+        <div class="sixth__body">
+          <p data-lines>Every guest travels with an <em>anfitrión</em>, a private host from Ignacio’s circle in Seville. The host knows the families who own the houses, speaks your language and arranges each day, from the car at the airport to the last table of the night.</p>
+          <p data-lines>The houses are old; the standard is not. Our interviews were clear: a historic house is only worth it if the bed, the bath, the kitchen and the timing match the best hotel in the city. That is the standard we hold the houses to.</p>
+        </div>
+        <dl class="sixth__figures">
+          <div><dt class="mono">1</dt><dd>private host, with you from arrival to departure</dd></div>
+          <div><dt class="mono">0</dt><dd>public listings. Every house is arranged through a personal introduction</dd></div>
+          <div><dt class="mono">8</dt><dd>chapters of the Sevillian year, each opened by a family who keeps it</dd></div>
+        </dl>
+        <p class="caption sixth__fig">From our customer interviews: access first, then a five-star night.</p>
+      </div>
+    </section>
+
+    <!-- V. The return -->
+    <section class="scene return" id="return" aria-label="The return flight">
+      <div class="return__stage">
+        <canvas class="return__globe" aria-hidden="true"></canvas>
+        <svg class="return__trail" aria-hidden="true" preserveAspectRatio="none"><line x1="0" y1="0" x2="0" y2="0"/></svg>
+        <svg class="return__jet" aria-hidden="true"><use href="#jet"/></svg>
+        <div class="return__copy grid">
+          <p class="kicker" data-lines>V · <em>La vuelta</em></p>
+          <p class="return__meta mono" data-lines>SVQ 37.39° N 5.98° W&ensp;→&ensp;JFK 40.71° N 74.00° W</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VI. Inquire -->
+    <section class="scene inquire" id="inquire" aria-label="Request an introduction">
+      <div class="inquire__stage">
+        <div class="inquire__door" aria-hidden="true">
+          <p class="mono">Sevilla&ensp;37.39° N&ensp;5.98° W</p>
+        </div>
+        <div class="inquire__content grid">
+          <p class="kicker inquire__kicker" data-lines>VI · <em>Por invitación</em></p>
+          <h2 class="inquire__title" data-lines>We open a small number of houses each season.</h2>
+          <button class="inquire__cta" type="button" aria-expanded="false" aria-controls="inquire-form" data-lines>Request an introduction</button>
+        </div>
+      </div>
+
+      <div class="inquire__formwrap" id="inquire-form" hidden>
+        <form class="form grid" novalidate>
+          <p class="form__intro">Tell us who is travelling and when. Ignacio or one of our hosts will reply personally.</p>
+          <label class="field field--name"><span>Name</span><input name="name" type="text" autocomplete="name" required></label>
+          <label class="field field--email"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+          <label class="field field--dates"><span>Travel dates</span><input name="dates" type="text" placeholder="e.g. 10 to 18 April 2027"></label>
+          <label class="field field--party"><span>Party size</span><input name="party" type="number" min="1" max="20" inputmode="numeric" placeholder="2"></label>
+          <fieldset class="field field--interests">
+            <legend>Interests</legend>
+            <div class="checks">
+              <label><input type="checkbox" name="interests" value="La casa"><span><em>La casa</em></span></label>
+              <label><input type="checkbox" name="interests" value="Semana Santa"><span><em>Semana Santa</em></span></label>
+              <label><input type="checkbox" name="interests" value="La Feria"><span><em>La Feria</em></span></label>
+              <label><input type="checkbox" name="interests" value="El caballo"><span><em>El caballo</em></span></label>
+              <label><input type="checkbox" name="interests" value="La plaza"><span><em>La plaza</em></span></label>
+              <label><input type="checkbox" name="interests" value="El campo"><span><em>El campo</em></span></label>
+              <label><input type="checkbox" name="interests" value="El río"><span><em>El río</em></span></label>
+              <label><input type="checkbox" name="interests" value="La noche"><span><em>La noche</em></span></label>
+            </div>
+          </fieldset>
+          <div class="form__foot">
+            <button class="form__submit" type="submit">Send the request</button>
+            <p class="form__status caption" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="caption">Umbral, a Columbia Business School venture concept, 2026</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script src="js/globe.js"></script>
+  <script src="js/reel.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
